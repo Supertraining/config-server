@@ -17,3 +17,14 @@ Arrancá este servicio primero. En otra terminal, verificá qué archivos devolv
 La primera respuesta debe incluir `customer-service.yml` con el puerto `8081` y la segunda `product-service.yml` con `8082`. Ambas incluyen `application.yml`. Para verificar compilación y empaquetado, ejecutá `./mvnw.cmd clean verify`.
 
 Si aparece solo `application.yml`, verificá que el archivo del servicio se llame exactamente como su `spring.application.name` y esté publicado en la rama `main` del remoto configurado.
+
+## Demo con los repositorios locales
+
+Si las carpetas están juntas, podés iniciar Config Server desde `config-server` con el repositorio Git local.
+
+```powershell
+$env:CONFIG_REPO_URI = [uri]::new((Resolve-Path -LiteralPath '../tp-config-repo').Path).AbsoluteUri
+./mvnw.cmd spring-boot:run
+```
+
+Para la entrega, configurá la URL HTTPS pública del repositorio.
