@@ -1,9 +1,9 @@
 # Config Server
 
-Lee la rama `main` del repositorio público `tp-config-repo` y entrega la configuración de clientes y productos. Requiere Java 21 y acceso al remoto Git. El Wrapper obtiene Maven y sus dependencias si es la primera ejecución.
+Lee la rama `main` del [repositorio público `tp-config-repo`](https://github.com/Supertraining/tp-config-repo) y entrega la configuración de clientes y productos. Requiere Java 21 y acceso al remoto Git. El Wrapper obtiene Maven y sus dependencias si es la primera ejecución.
 
 ```powershell
-$env:CONFIG_REPO_URI = Read-Host 'URL del repositorio público de configuración'
+$env:CONFIG_REPO_URI = 'https://github.com/Supertraining/tp-config-repo.git'
 ./mvnw.cmd spring-boot:run
 ```
 
